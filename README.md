@@ -12,6 +12,9 @@ nicholasmachogu99-ship-it • he/him
 ---
 
 ### Hi there 👋
+I'm a self-taught programmer who loves solving problems and building cool projects.  
+I work with different languages and tools, always learning and improving every day.
+
 
 ### Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/yourprofile)
