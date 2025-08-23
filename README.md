@@ -5,8 +5,8 @@ My first GitHub repository for practice.
   <img src="https://avatars.githubusercontent.com/u/00000000?v=4" alt="profile" width="160" style="border-radius:50%;"/>
 </p>
 
-### HAMISI  
-hamisiabbas2005-ship-it • he/him  
+### KHALIX 
+nicholasmachogu99-ship-it • he/him  
 **COMPUTER PROGRAMMER COMPUTER WIZARD**
 
 ---
