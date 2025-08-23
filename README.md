@@ -48,9 +48,12 @@ nicholasmachogu99-ship-it • he/him
 ---
 
 ### 📊 GitHub Stats:
-![Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true)
-![Streak](https://streak-stats.demolab.com?user=yourusername)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact)
+![Stats](https://github-readme-stats.vercel.app/api?username=hamisiabbas2005-ship-it&show_icons=true)
+![Streak](https://streak-stats.demolab.com?user=hamisiabbas2005-ship-it)
+
+**Current Streak:** 🔥 2 days  
+**Longest Streak:** 🔥 2 days (Aug 22 - Aug 23)
+
 
 <!-- Optional: Most Used Languages card sometimes needs 'hide' params to look clean -->
 <!-- Example: &hide=html,css -->
